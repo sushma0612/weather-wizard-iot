@@ -4,9 +4,13 @@ An offline dashboard for exploring environmental data in the classroom.
 
 **University of Wollongong · ECTE351 · Team project sponsored by the AustSTEM Foundation**
 
+![Station dashboard showing temperature, pressure, humidity, light, soil moisture and power readings](images/dashboard.png)
+
 ## How students use it
 
-Students connect to the hub’s local Wi-Fi network and open the dashboard in a browser. They select one of three stations, check its latest readings and open an individual sensor to explore changes over time. For example, a class can compare soil moisture over the last 24 and 72 hours without needing an internet connection.
+Students connect to the hub’s local Wi-Fi network and open the dashboard in a browser. They select a station, check its latest readings and open an individual sensor to explore changes over time. For example, a class can compare soil moisture over the last 24 and 72 hours without needing an internet connection.
+
+<img src="images/stations.png" width="230" alt="Station selection screen with three choices">
 
 ## My contribution
 
@@ -32,3 +36,9 @@ The sensor page requests fresh data every 30 seconds. This is the browser refres
 ## Design choice
 
 Hosting the compiled site on the hub lets a class use it without a cloud service. The browser handles CSV parsing and chart rendering, leaving the microcontroller to serve files over the local network.
+
+## Run the portfolio demo
+
+Use Node.js 22 and npm. Run `npm ci` and then `npm run dev` from this directory. Open the local URL printed by Vite. Select a station, open Temperature and try Last 72h. Run `npm run build` for a production build.
+
+This adaptation uses the React components documented in the final report. It replaces hardware requests with synthetic CSV data generated in src/sample.js, uses hash routing, and includes updated styling and navigation. It does not contain firmware or measured station data. The screenshots above show the original project (figures 5.6 and 5.7).
