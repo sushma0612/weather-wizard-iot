@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+header{display:flex;align-items:center;justify-content:space-between;padding:0 4%;height:56px;background:#182a46;color:white;font-weight:700}
+header span{font-size:clamp(10px,2vw,14px);font-weight:400;color:#cce8ff}
+#root>div{min-height:calc(100vh - 56px);height:auto}
+#root>div>div{height:auto}
+#root{color:#182a46}
+.bg-indigo-300{background:#d6e6fc;min-height:100px;height:100%}
+.bg-indigo-300:hover{background:#bfd9fc}
+.bg-indigo-300 p+p{font-size:1.45rem;margin-top:8px;font-weight:bold}
